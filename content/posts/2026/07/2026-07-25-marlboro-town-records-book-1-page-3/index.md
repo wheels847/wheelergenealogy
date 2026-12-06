@@ -86,7 +86,7 @@ Three days after learning the sheriff's warrant belonged to another man, the fam
 
 *Previous posts in this series:*
 - [Finally A Wheeler](/2026/01/04/finally-a-wheeler/) — January 4, 2026
-- [The Deputy Sheriff Question](/2026/01/05/deputy-sheriff-question/) — January 5, 2026
+- [The Deputy Sheriff Question](/2026/01/05/wheeler-weekly-the-deputy-sheriff-question-and-what-i-still-need-to-prove/) — January 5, 2026
 - [The Warrant in Hand](/2026/07/18/solomon-wheeler-counterfeiting-warrant-1777/) — July 18, 2026
 - [The Two Solomon Wheelers](/2026/07/19/two-solomon-wheelers/) — July 19, 2026
 - [Nineteen Days After Lexington](/2026/07/20/nineteen-days-after-lexington/) — July 20, 2026
