@@ -7,6 +7,8 @@ summary: "John Carolan’s obituary names his wife as Julia McConnon—yet most 
 draft: false
 ---
 
+> **Solved, December 31, 2026:** Julia was a McConnon, not a McConnell. Her parents were Thomas McConnon and Anne Lamb of Greaghnaroog, near Carrickmacross, County Monaghan. See [Julia McConnon's Parents, Found in a Carrickmacross Register](/2026/12/31/julia-mcconnon-parents-found/). The original page is unchanged below.
+
 Some genealogy mysteries aren’t about one missing record—they’re about a name that changes shape every time it touches paper.
 
 That’s where I am with **Julia**, the wife of **John Carolan**.
@@ -79,5 +81,3 @@ If you have any of the following, it could be the missing piece:
 Even a small clue—an Irish place name, a witness name, a sibling—can be enough to get unstuck.
 
 **Contact:** [/contact/](/contact/)
-
----
