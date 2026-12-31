@@ -49,17 +49,17 @@ I still don't know who the John Browand at Sugar Grove is. He could be Martha's 
 
 The Kauffman book points to Lancaster County, and the court and land records there describe the same family.
 
-John Stoner of Manheim Township died without a will before December 18, 1826. The Orphans' Court entry names his widow, Hannah, and six children: Jacob, Nancy, Elizabeth, John, Maria, and Martha. Nancy is the wife of John Browand. Elizabeth is the wife of David Grube. The book gives the same six children and the same husbands for Nancy and Elizabeth.
+John Stoner of Manheim Township died without a will before August 19, 1819. On that date the Orphans' Court named guardians for his six minor children. If Nancy was born about 1804, she was about 15. An entry from December 1826 names his widow, Hannah, and the six children: Jacob, Nancy, Elizabeth, John, Maria, and Martha. Nancy is the wife of John Browand. Elizabeth is the wife of David Grube. The book gives the same six children and the same husbands for Nancy and Elizabeth.
 
 Deeds from 1827 and 1828 show the heirs selling land. The 1828 deed says it plainly: "John Browand and Nancy his wife being one of the daughters of John Stoner late of Manheim Township."
 
-The court entry and both deeds have been checked against the page images. All three say Stoner, with a clear "n." The 1828 deed also describes Elizabeth as deceased. That fits the book, which says she died on November 4, 1827.
+The 1826 court entry and both deeds have been checked against the page images. All three say Stoner, with a clear "n." The 1828 deed also describes Elizabeth as deceased. That fits the book, which says she died on November 4, 1827.
 
 ## What is not proven yet
 
 **Are the two couples the same?** Martha's parents were John Browand and Nancy Stoner. The Lancaster County couple had the same names. Browand is an uncommon name, and I think they are the same people. A John and Nancy Browand were also selling land in Mill Creek, Erie County, Pennsylvania, in May 1830. The 1870 census has a Nancy Browand, born in Pennsylvania about 1804, in Cass County, Michigan. No record found so far connects Lancaster to Erie, or either one to Martha in Indiana.
 
-**Who was Nancy's mother?** The 1826 court entry names John Stoner's widow as Hannah, but it does not call her Nancy's mother. A later release says Hannah died in 1859. The Kauffman book says his wife was Anna Kauffman, who died in 1820. Hannah may have been a second wife. The book may also be wrong. Until a record answers it, I am leaving the question open.
+**Who was Nancy's mother?** Probably Hannah, John Stoner's widow, who died in 1859. No record found so far calls her Nancy's mother. The Kauffman book gives a different name, Anna Kauffman, but it appears to have merged two men named John Stoner. Anna Kauffman's husband was still alive on November 11, 1825. Nancy's father was dead by August 1819. The book's list of children matches the court record. The mother it gives them does not fit.
 
 ## What I am correcting
 
@@ -76,6 +76,8 @@ If your tree has Nancy Stover married to John Browand or John Bowman, please loo
 - Indiana, death certificate, John S. "Brawand," Goshen, Elkhart County, February 10, 1902. Ancestry, same collection, record 1954436. Read from the image; mother's surname hard to read.
 - Michigan, marriage record no. 172009, Silvester Beosecker and Mary Bailey, March 1919. Ancestry index only.
 - Lancaster County, Pennsylvania, Orphans' Court, estate of John Stoner, December 1826, p. 286. [FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9PF-XSK6-3), read from the image.
+- Lancaster County, release of July 8, 1820, recorded August 7, 1820, pp. 173-174, reciting the guardians named on August 19, 1819. [FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSFB-TS5T-Q), read from the image of a later typed copy.
+- Lancaster County, release of Emanuel Reigart and others to George B. Porter, March 22, 1826, showing Anna Kauffman's husband alive on November 11, 1825. [FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSF1-33WM-G), read from the image.
 - Lancaster County deeds, Stoner heirs to John Landis, April 2, 1827, pp. 308 and 311 ([FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSF1-64L4)), and to Samuel Hunsicker, March 31, 1828, p. 195 ([FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSF1-334X-2)). Read from the images.
 - Release by Jacob Stoner, 1859, giving Hannah Stoner's date of death. [FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSNL-79ZG-B), transcript only.
 - Erie County, Pennsylvania, deed, John and Nancy Browand, Mill Creek, May 25, 1830. [FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN2-KNM3), transcript only.
