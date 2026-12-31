@@ -11,6 +11,8 @@ tags:
   - "wheeler"
 ---
 
+> **Correction, December 31, 2026:** Sylvester's mother was Martha Browand, not Martha Ann Bowman. See [Nancy Stoner, Not Nancy Stover](/2026/12/31/nancy-stoner-not-stover/). The original post is unchanged below.
+
 ![Image](sylbeasecker_young.jpg)
 
 While we are talking about the Beaseckers, lets talk about one of the more interesting men in my family tree based upon what I have found out about him.  Sylvester B. Beasecker was born 06 Feb 1859 in Goshen, Elkhart, Indiana.  Sylvester is the son of Samuel Beasecker and Martha Ann Bowman.  Over the course of his life, Sylvester had four (4) wives, owned several businesses and lived in several different states to include Illinois, Indiana, Minnesota and Georgia.
