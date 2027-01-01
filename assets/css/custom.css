@@ -85,3 +85,243 @@
     flex-direction: column;
   }
 }
+
+/* Homepage: editorial, calm, and easy to scan */
+.wg-home {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 3.5rem) 0 1.5rem;
+}
+
+.wg-home-hero {
+  position: relative;
+  min-height: 330px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  padding: clamp(2rem, 7vw, 5.5rem);
+  border: 1px solid rgb(128 128 128 / 18%);
+  border-radius: 1.25rem;
+  background:
+    linear-gradient(112deg, rgb(14 26 45 / 94%) 0%, rgb(14 26 45 / 78%) 58%, rgb(14 26 45 / 42%) 100%),
+    url('/img/home-hero.jpg') center 58% / cover no-repeat;
+  box-shadow: 0 24px 60px rgb(0 0 0 / 16%);
+  color: #fff;
+}
+
+.wg-home-hero::after {
+  content: "";
+  position: absolute;
+  right: clamp(1.25rem, 5vw, 4rem);
+  bottom: -5rem;
+  width: 13rem;
+  height: 13rem;
+  border: 1px solid rgb(255 255 255 / 14%);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2.5rem rgb(255 255 255 / 3%), 0 0 0 5rem rgb(255 255 255 / 2%);
+}
+
+.wg-home-eyebrow {
+  margin: 0 0 1rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgb(221 230 241 / 82%);
+}
+
+.wg-home-hero h1 {
+  max-width: 760px;
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.8rem, 7vw, 5.4rem);
+  line-height: 0.94;
+  letter-spacing: -0.045em;
+  color: #fff;
+}
+
+.wg-home-hero h1 span {
+  color: #d6b77a;
+}
+
+.wg-home-intro {
+  max-width: 620px;
+  margin: 1.35rem 0 0;
+  font-size: clamp(1rem, 2vw, 1.16rem);
+  line-height: 1.65;
+  color: rgb(255 255 255 / 88%);
+}
+
+.wg-home-actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1.8rem;
+}
+
+.wg-home-actions a,
+.wg-home-contact a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.wg-home-primary {
+  padding: 0.78rem 1.15rem;
+  background: #fff;
+  color: #111827 !important;
+}
+
+.wg-home-secondary {
+  padding: 0.78rem 1.15rem;
+  border: 1px solid rgb(255 255 255 / 28%);
+  color: #fff !important;
+  background: rgb(255 255 255 / 8%);
+}
+
+.wg-home-actions a:hover,
+.wg-home-contact a:hover {
+  transform: translateY(-1px);
+}
+
+.wg-home-paths {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 1.25rem 0 2.75rem;
+  border-top: 1px solid rgb(128 128 128 / 22%);
+  border-bottom: 1px solid rgb(128 128 128 / 22%);
+}
+
+.wg-home-path {
+  min-height: 150px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.9rem;
+  align-items: start;
+  padding: 1.5rem 1.25rem;
+  text-decoration: none;
+  transition: background 160ms ease;
+}
+
+.wg-home-path + .wg-home-path {
+  border-left: 1px solid rgb(128 128 128 / 22%);
+}
+
+.wg-home-path:hover {
+  background: rgb(128 128 128 / 7%);
+}
+
+.wg-home-path-number {
+  padding-top: 0.12rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  opacity: 0.58;
+}
+
+.wg-home-path strong {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-size: 1.05rem;
+}
+
+.wg-home-path small {
+  display: block;
+  line-height: 1.5;
+  opacity: 0.78;
+}
+
+.wg-home-path-arrow {
+  font-size: 1.1rem;
+  transition: transform 160ms ease;
+}
+
+.wg-home-path:hover .wg-home-path-arrow {
+  transform: translateX(3px);
+}
+
+.wg-home-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin: 0 0 1.25rem;
+  padding: 1.25rem 1.4rem;
+  border-radius: 0.9rem;
+  background: rgb(128 128 128 / 8%);
+}
+
+.wg-home-contact p {
+  margin: 0;
+}
+
+.wg-home-contact a {
+  flex-shrink: 0;
+  padding: 0.65rem 0.95rem;
+  border: 1px solid rgb(128 128 128 / 28%);
+}
+
+/* Keep the homepage's recent section readable rather than a dense card wall. */
+.wg-home ~ h2,
+.wg-home + h2 {
+  margin-top: 2.75rem;
+}
+
+@media (max-width: 767px) {
+  .wg-home {
+    padding-top: 0.75rem;
+  }
+
+  .wg-home-hero {
+    min-height: 390px;
+    padding: 2.25rem 1.4rem;
+  }
+
+  .wg-home-hero h1 {
+    font-size: clamp(2.65rem, 14vw, 4rem);
+  }
+
+  .wg-home-actions {
+    align-items: stretch;
+  }
+
+  .wg-home-actions a {
+    width: 100%;
+  }
+
+  .wg-home-paths {
+    grid-template-columns: 1fr;
+  }
+
+  .wg-home-path {
+    min-height: 118px;
+  }
+
+  .wg-home-path + .wg-home-path {
+    border-left: 0;
+    border-top: 1px solid rgb(128 128 128 / 22%);
+  }
+
+  .wg-home-contact {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .wg-home-contact a {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wg-home-actions a,
+  .wg-home-path-arrow {
+    transition: none;
+  }
+}

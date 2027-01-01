@@ -45,11 +45,11 @@ layout = "fixed-fill-blur"
 layout = "background"
 homepageImage = "img/home-hero.jpg"
 showRecent = true
-showRecentItems = 9
+showRecentItems = 5
 showMoreLink = true
 showMoreLinkDest = "/posts/"
-cardView = true
-cardViewScreenWidth = true
+cardView = false
+cardViewScreenWidth = false
 layoutBackgroundBlur = true
 disableHeroImageFilter = false
 
