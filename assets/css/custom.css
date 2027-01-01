@@ -11,3 +11,77 @@
     max-width: 1400px !important;
   }
 }
+
+/* Mailing list signup */
+.mailing-list-card {
+  margin: 1rem 0 2rem;
+  padding: 1.25rem;
+  border: 1px solid rgb(128 128 128 / 24%);
+  border-radius: 0.75rem;
+}
+
+.mailing-list-card label {
+  font-weight: 700;
+}
+
+.mailing-list-controls {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.mailing-list-controls input,
+.mailing-list-controls button {
+  min-height: 44px;
+  border-radius: 0.5rem;
+}
+
+.mailing-list-controls input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid rgb(128 128 128 / 45%);
+  background: transparent;
+}
+
+.mailing-list-controls button {
+  padding: 0.65rem 1rem;
+  border: 0;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.mailing-list-controls button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.mailing-list-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin-top: 0.9rem;
+  font-weight: 400 !important;
+}
+
+.mailing-list-consent input {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-top: 0.15rem;
+}
+
+.mailing-list-honeypot {
+  position: absolute;
+  left: -10000px;
+}
+
+.mailing-list-status {
+  min-height: 1.5em;
+  margin: 0.75rem 0 0;
+}
+
+@media (max-width: 640px) {
+  .mailing-list-controls {
+    flex-direction: column;
+  }
+}
