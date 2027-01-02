@@ -94,7 +94,7 @@ description: "Photo essays, document deep-dives, and research notes as I build o
       <p class="wg-home-section-kicker">Current focus</p>
       <h2>Bedfordshire origins</h2>
       <p>Explore Wheeler family lines and the documents that connect them.</p>
-      <a href="/places/bedfordshire/">View Bedfordshire <span aria-hidden="true">→</span></a>
+      <a href="/places/">View Bedfordshire <span aria-hidden="true">→</span></a>
     </section>
   </aside>
 </div>
