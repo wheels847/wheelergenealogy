@@ -87,6 +87,7 @@ description: "Photo essays, document deep-dives, and research notes as I build o
         <a href="/surnames/">Surnames <span aria-hidden="true">→</span></a>
         <a href="/places/">Places <span aria-hidden="true">→</span></a>
         <a href="/series/">Research series <span aria-hidden="true">→</span></a>
+        <a href="https://www.ancestry.com/family-tree/tree/205706879/family?cfpid=212694047563" target="_blank" rel="noopener noreferrer">Ancestry family tree <span aria-hidden="true">↗</span></a>
       </nav>
     </section>
 
