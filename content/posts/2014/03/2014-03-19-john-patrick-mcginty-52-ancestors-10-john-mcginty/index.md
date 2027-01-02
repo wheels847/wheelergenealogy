@@ -1,6 +1,8 @@
 ---
 title: "John Patrick McGinty (52 Ancestors, #10 John McGinty)"
 date: 2014-03-19
+featureImage: "feature.jpg"
+slug: "john-patrick-mcginty-52-ancestors-10-john-mcginty"
 categories: 
   - "genealogy"
 tags: 

@@ -2,6 +2,7 @@
 title: "Carra Inez Tuttle (52 Ancestors; #6 Carra Inez Tuttle"
 date: 2014-02-14
 slug: "carra-inez-tuttle-52-ancestors-6-carra-inez-tuttle"
+featureImage: "feature.jpg"
 categories: 
   - "genealogy"
 tags: 

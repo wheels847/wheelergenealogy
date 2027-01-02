@@ -1,6 +1,8 @@
 ---
 title: "Margaret McTavish (52 Ancestors; #7 Margaret McTavish)"
 date: 2014-03-02
+featureImage: "feature.jpg"
+slug: "margaret-mctavish-52-ancestors-7-margaret-mctavish"
 categories: 
   - "genealogy"
 tags: 
