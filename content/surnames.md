@@ -9,7 +9,7 @@ This page is a curated entry point into the archive by **surname**. Many posts i
 ## Core families
 - **Wheeler** → [/tags/wheeler/](/tags/wheeler/)
 - **Tuttle** → [/tags/tuttle/](/tags/tuttle/)
-- **Beasecker / Basecker** → [/tags/beasecker/](/tags/beasecker/)
+- **Beasecker / Besecker** → [/tags/beasecker/](/tags/beasecker/)
 - **Bowman** → [/tags/bowman/](/tags/bowman/)
 - **Brown / Brower** → [/tags/brown/](/tags/brown/)
 
