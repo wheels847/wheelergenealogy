@@ -2,6 +2,7 @@
 title: "Michael McGinty (52 Ancestors; #4 Michael McGinty)"
 date: 2014-01-28
 slug: "michael-mcginty-52-ancestors-4-michael-mcginty"
+featureImage: "feature.jpg"
 categories: 
   - "genealogy"
 tags: 

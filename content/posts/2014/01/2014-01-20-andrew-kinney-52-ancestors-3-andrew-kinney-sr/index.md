@@ -1,6 +1,8 @@
 ---
 title: "Andrew Kinney (52 Ancestors; #3 Andrew Kinney, Sr.)"
 date: 2014-01-20
+featureImage: "feature.jpg"
+slug: "andrew-kinney-52-ancestors-3-andrew-kinney-sr"
 categories: 
   - "genealogy"
 tags: 

@@ -1,6 +1,8 @@
 ---
 title: "Sylvester Beasecker (52 Ancestors: #2 Sylvester B. Beasecker)"
 date: 2014-01-12
+featureImage: "feature.jpg"
+slug: "sylvester-beasecker-52-ancestors-2-sylvester-b-beasecker"
 categories: 
   - "genealogy"
 tags:

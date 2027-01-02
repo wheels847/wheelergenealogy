@@ -1,7 +1,9 @@
 ---
 title: "Martha Beasecker (52 Ancestors: #1 Martha Ann Bowman Beasecker)"
 date: 2014-01-05
-categories: 
+slug: "martha-beasecker-52-ancestors-1-martha-ann-bowman-beasecker"
+featureImage: "feature.jpg"
+categories:
   - "genealogy"
 tags: 
   - "52-ancestors"

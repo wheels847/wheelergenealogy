@@ -1,6 +1,9 @@
 ---
 title: "Elizabeth Helen Beasecker (52 Ancestors, #11 Elizabeth Beasecker)"
 date: 2014-04-06
+featureImage: "feature.jpg"
+slug: "elizabeth-helen-beasecker-52-ancestors-11-elizabeth-beasecker"
+categories:
 ---
 
 Elizabeth "Billie" Helen Beasecker was born 27 December 1907 in Melrose Park, Cook County, Illinois. Elizabeth Beasecker is the daughter of Katherine Kinney (b. 11 Oct 1869; d. 23 Dec 1912) and Sylvester B. Beasecker (b. 06 Feb 1859; d. 01 May 1933). Elizabeth was the fourth of four children born of Katherine and Sylvester.
